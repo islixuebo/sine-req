@@ -1,0 +1,12 @@
+---
+description: 输出规范：AI 生成内容须使用中文、markdown 格式、表格优先
+alwaysApply: true
+enabled: true
+updatedAt: 2026-08-14T00:00:00.000Z
+---
+
+# 输出规范
+
+- 使用 **中文** 输出。
+- 使用 **markdown** 格式。
+- **表格优先** 于纯文字描述（能列表格的不写大段文字）。

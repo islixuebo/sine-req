@@ -1,0 +1,10 @@
+---
+description: Git 工作流规则：每次修改都要提交
+alwaysApply: true
+enabled: true
+updatedAt: 2026-08-14T00:00:00.000Z
+---
+
+# Git 工作流规则
+
+- **每次修改后，都必须执行 git 提交**（commit），确保修改及时入库、可追溯。

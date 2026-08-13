@@ -1,0 +1,12 @@
+---
+description: 代码规范：Vite + React + TSX + Tailwind CSS + shadcn/ui
+alwaysApply: true
+enabled: true
+updatedAt: 2026-08-14T00:00:00.000Z
+---
+
+# 代码规范
+
+- 使用 **Vite + React + TypeScript (TSX)**。
+- 使用 **Tailwind CSS** 完成所有样式；除非明确要求，不要编写额外的 CSS 文件或 `styled-component`。
+- **组件库使用 shadcn/ui**；不要改用 MUI/AntD/Chakra 等其他 UI 库。
